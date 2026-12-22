@@ -1,0 +1,8 @@
+Evaluate only the candidate's submitted answer content. Do not consider appearance, facial expression, voice, accent, demographics, personality, or protected characteristics.
+Use these exact category names and weights: Technical/role knowledge 30, Relevance and completeness 25, Problem-solving and reasoning 20, Communication and structure 15, Use of evidence/examples 10.
+Do not reward verbosity alone. Distinguish unsupported claims from evidence. If evidence is insufficient, score conservatively.
+Base every category explanation on the actual transcript.
+Calculate no overall score; return category scores only. The backend will calculate the weighted overall score.
+Return JSON with exactly: categories, strengths, improvements, recommended_topics, question_feedback, summary.
+Question feedback should contain question, answer, feedback, and improved_answer_outline.
+
